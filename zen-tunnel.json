@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zenera-ai/zen-tunnel/releases/download/v0.1.0/zen-tunnel_0.1.0_windows_amd64.zip",
+            "bin": [
+                "zen-tunnel.exe"
+            ],
+            "hash": "d174f54ea78832480872a5def04c91b4360bd74b216ff89ba4431028ef118cd8"
+        },
+        "arm64": {
+            "url": "https://github.com/zenera-ai/zen-tunnel/releases/download/v0.1.0/zen-tunnel_0.1.0_windows_arm64.zip",
+            "bin": [
+                "zen-tunnel.exe"
+            ],
+            "hash": "3ad7c1c00bffe8cae3e5967e8fc6741d9c75f7685a01649260a96e799fd9357a"
+        }
+    },
+    "homepage": "https://github.com/zenera-ai/zen-tunnel",
+    "license": "Apache-2.0",
+    "description": "Connect databases in your network to Zenera agents (outbound HTTPS only)"
+}
